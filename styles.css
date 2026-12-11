@@ -1,0 +1,20 @@
+body {
+  padding: 25px;
+  margin: 0;
+  background-color: #d3d3d3; /* light silver */
+  color: #222222; /* deep charcoal */
+  font-family: Georgia, serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #9e2a00; /* dark burnt orange */
+  font-family: "Arial Black", sans-serif;
+}
+
+a {
+  color: #8b1e1e; /* dark brick red */
+}
+
+a:hover {
+  color: #cc5500; /* burnt orange */
+}
