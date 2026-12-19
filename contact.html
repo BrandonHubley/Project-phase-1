@@ -34,12 +34,36 @@
       <p>Phone number: 603-994-0945</p>
     </section>
 
-    <section>
-      <h2>Details</h2>
-      <ul>
-        <li>Please contact me anytime between 10:00 a.m. to 10:00 p.m.</li>
-      </ul>
-    </section>
+  <form id="contactForm" action="https://wp.zybooks.com/form-viewer.php" method="POST">
+
+    <label for="fullName">Full Name:</label>
+    <input type="text" id="fullName" name="fullName" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Telephone Number:</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="birthday">Birthday:</label>
+    <input type="date" id="birthday" name="birthday" required>
+
+    <label for="message">Comment or Question:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="confirmPassword">Confirm Password:</label>
+    <input type="password" id="confirmPassword" name="confirmPassword" required>
+
+    <p id="errorMessage"></p>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+<script src="script.js" defer></script>
   </main>
 
   <footer>
