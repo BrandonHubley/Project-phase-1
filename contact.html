@@ -33,17 +33,19 @@
       <p>Email: Bmh070500@gmail.com</p>
       <p>Phone number: 603-994-0945</p>
     </section>
-
-  <form id="contactForm" action="https://wp.zybooks.com/form-viewer.php" method="POST">
+<form id="contactForm" action="https://wp.zybooks.com/form-viewer.php" method="POST" novalidate>
 
     <label for="fullName">Full Name:</label>
-    <input type="text" id="fullName" name="fullName" required>
+    <input type="text" id="fullName" name="fullName"
+           minlength="5" maxlength="50" required>
 
     <label for="email">Email Address:</label>
     <input type="email" id="email" name="email" required>
 
     <label for="phone">Telephone Number:</label>
-    <input type="tel" id="phone" name="phone" required>
+    <input type="tel" id="phone" name="phone"
+           pattern="\([0-9]{3}\) [0-9]{3}-[0-9]{4}"
+           placeholder="(603) 123-4567" required>
 
     <label for="birthday">Birthday:</label>
     <input type="date" id="birthday" name="birthday" required>
@@ -57,12 +59,14 @@
     <label for="confirmPassword">Confirm Password:</label>
     <input type="password" id="confirmPassword" name="confirmPassword" required>
 
-    <p id="errorMessage"></p>
+    <div id="errorMessage" role="alert"></div>
 
     <button type="submit">Submit</button>
 
 </form>
 
+<script src="script.js" defer></script>
+  
 <script src="script.js" defer></script>
   </main>
 
