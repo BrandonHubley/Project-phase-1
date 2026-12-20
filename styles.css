@@ -18,3 +18,18 @@ a {
 a:hover {
   color: #cc5500; /* burnt orange */
 }
+
+#errorMessage {
+    color: darkred;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+#errorMessage:not(:empty) {
+    background-color: #ffe6e6;
+    border: 1px solid darkred;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+}
