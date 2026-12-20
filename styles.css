@@ -4,11 +4,20 @@ body {
   background-color: #e6f4ff; /* light silver */
   color: #222222; /* deep charcoal */
   font-family: Georgia, serif;
+  background: linear-gradient(135deg, #e6f4ff, #b8cfe0);
+  background-attachment: fixed;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: 0.3px;
 }
 
 h1, h2, h3, h4, h5, h6 {
   color: #9e2a00; /* dark burnt orange */
   font-family: "Arial Black", sans-serif;
+  text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.12);
+  letter-spacing: 0.5px;
 }
 
 a {
@@ -16,7 +25,13 @@ a {
 }
 
 a:hover {
-  color: #cc5500; /* burnt orange */
+  color: #cc5500;
+  text-decoration: underline; /* burnt orange */
+}
+
+a:focus-visible {
+    outline: 2px solid #9e2a00;
+    outline-offset: 4px;
 }
 
 #errorMessage {
