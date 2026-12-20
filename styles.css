@@ -66,3 +66,25 @@ a:hover {
     box-sizing: border-box;
     transition: border-color 0.3s, box-shadow 0.3s;
 }
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    outline: none;
+    border-color: #366da8;
+    box-shadow: 0 0 0 3px rgba(54, 109, 168, 0.2);
+    background-color: white;
+}
+
+#contactForm button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #203b59;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
